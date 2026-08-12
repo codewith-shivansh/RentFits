@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #e11d48; /* rose-600 */
+  --color-primary-hover: #be123c; /* rose-700 */
+  --color-primary-light: #fff1f2; /* rose-50 */
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
